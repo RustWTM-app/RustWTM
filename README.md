@@ -21,7 +21,7 @@ RustWTM supports 64-bit Windows 10 1809 or later and Windows 11.
 
 | Platform | Download | Run |
 |----------|----------|-----|
-| **Windows x64** | [RustWTM-Windows-x64.exe](../../releases) | Run installer → launch RustWTM |
+| **Windows x64** | [RustWTM-Windows-x64.7z](../../releases) | Run installer → launch RustWTM |
 
 ## What you can do
 
